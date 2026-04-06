@@ -1,1 +1,9 @@
-
+{
+  "version": "1.1",
+  "url": "https://github.com/Haris16-code/Speqly/raw/refs/heads/main/assets/Speqly_v1.1.zip",
+  "changelog": [
+    "Improved boot time accuracy.",
+    "Integrated native WMI monitoring.",
+    "Added auto-updater system."
+  ]
+}
